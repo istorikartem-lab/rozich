@@ -1,0 +1,13 @@
+{
+  "name": "rozich",
+  "version": "1.0.0",
+  "description": "Фастфуд экосистема ROZICH",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["fastfood", "restaurant", "nodejs"],
+  "author": "",
+  "license": "ISC"
+}

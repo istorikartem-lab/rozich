@@ -1,0 +1,580 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "user",
+      "password": "user",
+      "role": "user"
+    }
+  ],
+  "places": [
+    {
+      "id": 1,
+      "name": "ROZICH Русское Поле",
+      "address": "Таганрог, Русское Поле",
+      "lat": 47.222,
+      "lon": 38.917,
+      "menuDisabled": []
+    },
+    {
+      "id": 2,
+      "name": "ROZICH ONES - Быстрое питание",
+      "address": "Таганрог, Центральный",
+      "lat": 47.215,
+      "lon": 38.923,
+      "menuDisabled": [
+        6,
+        7,
+        8,
+        12,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "cat": "Хиты",
+      "name": "Биг Роза",
+      "price": 299,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "burger",
+        "removable": [
+          "Лук",
+          "Соус",
+          "Огурцы"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "cat": "Хиты",
+      "name": "Биг Тейстов",
+      "price": 319,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 3,
+      "cat": "Комбо",
+      "name": "Биг Роза Комбо",
+      "price": 399,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "combo",
+        "burgerChoices": [
+          1,
+          2,
+          15
+        ],
+        "snackChoices": [
+          23,
+          24,
+          25
+        ],
+        "drinkChoices": [
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "cat": "Комбо",
+      "name": "Биг Тейстов Комбо",
+      "price": 419,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "combo",
+        "burgerChoices": [
+          1,
+          2,
+          15
+        ],
+        "snackChoices": [
+          23,
+          24,
+          25
+        ],
+        "drinkChoices": [
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "cat": "Комбо",
+      "name": "Классик Комбо",
+      "price": 349,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "combo",
+        "burgerChoices": [
+          15,
+          16,
+          17
+        ],
+        "snackChoices": [
+          23,
+          24,
+          25
+        ],
+        "drinkChoices": [
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "cat": "Сеты",
+      "name": "Сет “Куриный удар”",
+      "price": 499,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "set",
+        "items": [
+          {
+            "type": "chicken",
+            "choices": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "count": 2
+          },
+          {
+            "type": "snack",
+            "choices": [
+              23,
+              24,
+              25
+            ],
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "cat": "Сеты",
+      "name": "Сет “Друзья”",
+      "price": 599,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "set",
+        "items": [
+          {
+            "type": "burger",
+            "choices": [
+              1,
+              2,
+              15,
+              16,
+              17,
+              18
+            ],
+            "count": 2
+          },
+          {
+            "type": "snack",
+            "choices": [
+              23,
+              24,
+              25
+            ],
+            "count": 2
+          },
+          {
+            "type": "drink",
+            "choices": [
+              26,
+              27,
+              28,
+              29
+            ],
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "cat": "Сеты",
+      "name": "Сет “Rozich XL”",
+      "price": 699,
+      "img": "https://i.imgur.com/0XKzn9S.png",
+      "options": {
+        "type": "set",
+        "items": [
+          {
+            "type": "burger",
+            "choices": [
+              1,
+              2
+            ],
+            "count": 2
+          },
+          {
+            "type": "snack",
+            "choices": [
+              23,
+              24,
+              25
+            ],
+            "count": 2
+          },
+          {
+            "type": "drink",
+            "choices": [
+              26,
+              27,
+              28,
+              29
+            ],
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "cat": "Пары",
+      "name": "Бургер + Кофе",
+      "price": 249,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "pair",
+        "burgerChoices": [
+          1,
+          2,
+          15,
+          16,
+          17,
+          18
+        ],
+        "drinkChoices": [
+          28
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "cat": "Пары",
+      "name": "Фри + Cola",
+      "price": 159,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "pair",
+        "snackChoices": [
+          23
+        ],
+        "drinkChoices": [
+          26
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "cat": "Пары",
+      "name": "Чизбургер + Фри",
+      "price": 279,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "pair",
+        "burgerChoices": [
+          16
+        ],
+        "snackChoices": [
+          23
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "cat": "Акции",
+      "name": "2 Чизбургера",
+      "price": 299,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 13,
+      "cat": "Акции",
+      "name": "Каждый 3-й бургер — -50%",
+      "price": 0,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 14,
+      "cat": "Акции",
+      "name": "Фри в подарок от 600 ₽",
+      "price": 0,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 15,
+      "cat": "Бургеры",
+      "name": "Классик Rozich",
+      "price": 199,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "burger",
+        "removable": [
+          "Лук",
+          "Соус",
+          "Огурцы"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "cat": "Бургеры",
+      "name": "Чизбургер",
+      "price": 219,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "burger",
+        "removable": [
+          "Лук",
+          "Соус"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "cat": "Бургеры",
+      "name": "Беконбургер",
+      "price": 239,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "burger",
+        "removable": [
+          "Лук",
+          "Соус"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "cat": "Бургеры",
+      "name": "Острый Rozich",
+      "price": 229,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "burger",
+        "removable": [
+          "Лук"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "cat": "Курица",
+      "name": "Стрипсы (3 шт)",
+      "price": 149,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 20,
+      "cat": "Курица",
+      "name": "Стрипсы (6 шт)",
+      "price": 279,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 21,
+      "cat": "Курица",
+      "name": "Крылышки (5 шт)",
+      "price": 229,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 22,
+      "cat": "Курица",
+      "name": "Наггетсы (6 шт)",
+      "price": 169,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 23,
+      "cat": "Закуски",
+      "name": "Картофель фри",
+      "price": 109,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 24,
+      "cat": "Закуски",
+      "name": "Сырные палочки",
+      "price": 149,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 25,
+      "cat": "Закуски",
+      "name": "Луковые кольца",
+      "price": 139,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 26,
+      "cat": "Напитки",
+      "name": "Cola 0.5",
+      "price": 89,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 27,
+      "cat": "Напитки",
+      "name": "Сок",
+      "price": 99,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 28,
+      "cat": "Напитки",
+      "name": "Кофе",
+      "price": 89,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 29,
+      "cat": "Напитки",
+      "name": "Вода",
+      "price": 69,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 30,
+      "cat": "Роллы",
+      "name": "Филадельфия",
+      "price": 349,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "roll",
+        "removable": [
+          "Огурец",
+          "Авокадо",
+          "Сыр Филадельфия"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "cat": "Роллы",
+      "name": "Калифорния",
+      "price": 329,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "roll",
+        "removable": [
+          "Икра",
+          "Авокадо"
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "cat": "Роллы",
+      "name": "Унаги",
+      "price": 399,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "roll",
+        "removable": [
+          "Угорь",
+          "Соус"
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "cat": "Роллы",
+      "name": "Запечённый с лососем",
+      "price": 379,
+      "img": "https://i.imgur.com/4YQZ6Fq.png"
+    },
+    {
+      "id": 34,
+      "cat": "Шаурма",
+      "name": "Шаурма с курицей",
+      "price": 199,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "shawarma",
+        "removable": [
+          "Лук",
+          "Соус",
+          "Овощи"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "cat": "Шаурма",
+      "name": "Шаурма с говядиной",
+      "price": 229,
+      "img": "https://i.imgur.com/4YQZ6Fq.png",
+      "options": {
+        "type": "shawarma",
+        "removable": [
+          "Лук",
+          "Соус",
+          "Овощи"
+        ]
+      }
+    }
+  ],
+  "promos": [
+    {
+      "id": 1,
+      "title": "🔥 Твой Фест",
+      "text": "Комбо по суперцене сегодня!"
+    }
+  ],
+  "orders": [],
+  "carts": {
+    "user": [
+      {
+        "id": 18,
+        "cat": "Бургеры",
+        "name": "Острый Rozich",
+        "price": 229,
+        "img": "https://i.imgur.com/4YQZ6Fq.png",
+        "options": {
+          "remove": [
+            "Лук"
+          ]
+        }
+      }
+    ]
+  }
+}
